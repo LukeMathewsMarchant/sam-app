@@ -44,6 +44,7 @@ jobs:
           echo 'running unit tests'
           npm install
           npm run test
+        working-directory: hello-world
 
   delete-feature:
     if: startsWith(github.event.ref, 'feature') && github.event_name == 'delete'
