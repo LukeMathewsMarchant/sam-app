@@ -1,0 +1,13 @@
+{
+    "files.exclude": {
+        "**/.git": false,
+        "**/.svn": false,
+        "**/.hg": false,
+        "**/.jj": false,
+        "**/flutter/ephemeral": false,
+        "**/Flutter/ephemeral": false,
+        "**/.symlinks": false,
+        "**/.plugin_symlinks": false,
+        "**/.widget_preview": false
+    }
+}
